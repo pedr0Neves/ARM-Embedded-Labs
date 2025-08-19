@@ -1,0 +1,186 @@
+
+startup.bin:     file format binary
+startup.bin
+architecture: UNKNOWN!, flags 0x00000000:
+
+start address 0x00000000
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .data         0000029c  00000000  00000000  00000000  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+SYMBOL TABLE:
+no symbols
+
+
+
+Disassembly of section .data:
+
+00000000 <.data>:
+   0:	e59ff018 	ldr	pc, [pc, #24]	; 0x20
+   4:	e59ff018 	ldr	pc, [pc, #24]	; 0x24
+   8:	e59ff018 	ldr	pc, [pc, #24]	; 0x28
+   c:	e59ff018 	ldr	pc, [pc, #24]	; 0x2c
+  10:	e59ff018 	ldr	pc, [pc, #24]	; 0x30
+  14:	e1a00000 	nop			; (mov r0, r0)
+  18:	e59ff018 	ldr	pc, [pc, #24]	; 0x38
+  1c:	e59ff018 	ldr	pc, [pc, #24]	; 0x3c
+  20:	80000040 	andhi	r0, r0, r0, asr #32
+  24:	4030ce24 	eorsmi	ip, r0, r4, lsr #28
+  28:	4030ce28 	eorsmi	ip, r0, r8, lsr #28
+  2c:	4030ce2c 	eorsmi	ip, r0, ip, lsr #28
+  30:	4030ce30 	eorsmi	ip, r0, r0, lsr lr
+  34:	e1a00000 	nop			; (mov r0, r0)
+  38:	4030ce38 	eorsmi	ip, r0, r8, lsr lr
+  3c:	4030ce3c 	eorsmi	ip, r0, ip, lsr lr
+  40:	e10f0000 	mrs	r0, CPSR
+  44:	e3c0001f 	bic	r0, r0, #31
+  48:	e3800013 	orr	r0, r0, #19
+  4c:	e38000c0 	orr	r0, r0, #192	; 0xc0
+  50:	e129f000 	msr	CPSR_fc, r0
+  54:	eb000013 	bl	0xa8
+  58:	eb00001a 	bl	0xc8
+  5c:	eb000053 	bl	0x1b0
+  60:	e28f0f7a 	add	r0, pc, #488	; 0x1e8
+  64:	eb00005f 	bl	0x1e8
+  68:	e59f01f4 	ldr	r0, [pc, #500]	; 0x264
+  6c:	e3a01602 	mov	r1, #2097152	; 0x200000
+  70:	e5801000 	str	r1, [r0]
+  74:	eb000006 	bl	0x94
+  78:	eb00002d 	bl	0x134
+  7c:	e59f01e4 	ldr	r0, [pc, #484]	; 0x268
+  80:	e3a01602 	mov	r1, #2097152	; 0x200000
+  84:	e5801000 	str	r1, [r0]
+  88:	eb000001 	bl	0x94
+  8c:	eb000028 	bl	0x134
+  90:	eafffff4 	b	0x68
+  94:	e3e0120f 	mvn	r1, #-268435456	; 0xf0000000
+  98:	e2411001 	sub	r1, r1, #1
+  9c:	e3510000 	cmp	r1, #0
+  a0:	1afffffc 	bne	0x98
+  a4:	e12fff1e 	bx	lr
+  a8:	e59f01bc 	ldr	r0, [pc, #444]	; 0x26c
+  ac:	e59f11bc 	ldr	r1, [pc, #444]	; 0x270
+  b0:	e5801000 	str	r1, [r0]
+  b4:	e59f01b8 	ldr	r0, [pc, #440]	; 0x274
+  b8:	e5901000 	ldr	r1, [r0]
+  bc:	e3c11602 	bic	r1, r1, #2097152	; 0x200000
+  c0:	e5801000 	str	r1, [r0]
+  c4:	e12fff1e 	bx	lr
+  c8:	e92d4003 	push	{r0, r1, lr}
+  cc:	e59f01a4 	ldr	r0, [pc, #420]	; 0x278
+  d0:	e3a01002 	mov	r1, #2
+  d4:	e5801000 	str	r1, [r0]
+  d8:	e59f019c 	ldr	r0, [pc, #412]	; 0x27c
+  dc:	e5801000 	str	r1, [r0]
+  e0:	e59f0198 	ldr	r0, [pc, #408]	; 0x280
+  e4:	e59f1198 	ldr	r1, [pc, #408]	; 0x284
+  e8:	e580106c 	str	r1, [r0, #108]	; 0x6c
+  ec:	e59f1194 	ldr	r1, [pc, #404]	; 0x288
+  f0:	e5801070 	str	r1, [r0, #112]	; 0x70
+  f4:	e3a01048 	mov	r1, #72	; 0x48
+  f8:	e5801054 	str	r1, [r0, #84]	; 0x54
+  fc:	e59f017c 	ldr	r0, [pc, #380]	; 0x280
+ 100:	e3a01001 	mov	r1, #1
+ 104:	e5801040 	str	r1, [r0, #64]	; 0x40
+ 108:	e8bd8003 	pop	{r0, r1, pc}
+ 10c:	e92d4007 	push	{r0, r1, r2, lr}
+ 110:	e1a02000 	mov	r2, r0
+ 114:	e2020070 	and	r0, r2, #112	; 0x70
+ 118:	e1a00220 	lsr	r0, r0, #4
+ 11c:	e2800030 	add	r0, r0, #48	; 0x30
+ 120:	eb000012 	bl	0x170
+ 124:	e202000f 	and	r0, r2, #15
+ 128:	e2800030 	add	r0, r0, #48	; 0x30
+ 12c:	eb00000f 	bl	0x170
+ 130:	e8bd8007 	pop	{r0, r1, r2, pc}
+ 134:	e92d4007 	push	{r0, r1, r2, lr}
+ 138:	e59f1140 	ldr	r1, [pc, #320]	; 0x280
+ 13c:	e5910008 	ldr	r0, [r1, #8]
+ 140:	ebfffff1 	bl	0x10c
+ 144:	e3a0003a 	mov	r0, #58	; 0x3a
+ 148:	eb000008 	bl	0x170
+ 14c:	e5910004 	ldr	r0, [r1, #4]
+ 150:	ebffffed 	bl	0x10c
+ 154:	e3a0003a 	mov	r0, #58	; 0x3a
+ 158:	eb000004 	bl	0x170
+ 15c:	e5910000 	ldr	r0, [r1]
+ 160:	ebffffe9 	bl	0x10c
+ 164:	e3a0000d 	mov	r0, #13
+ 168:	eb000000 	bl	0x170
+ 16c:	e8bd8007 	pop	{r0, r1, r2, pc}
+ 170:	e92d4006 	push	{r1, r2, lr}
+ 174:	e59f1110 	ldr	r1, [pc, #272]	; 0x28c
+ 178:	e5912014 	ldr	r2, [r1, #20]
+ 17c:	e2022020 	and	r2, r2, #32
+ 180:	e3520000 	cmp	r2, #0
+ 184:	0afffffb 	beq	0x178
+ 188:	e5c10000 	strb	r0, [r1]
+ 18c:	e8bd8006 	pop	{r1, r2, pc}
+ 190:	e92d4006 	push	{r1, r2, lr}
+ 194:	e59f10f0 	ldr	r1, [pc, #240]	; 0x28c
+ 198:	e5912014 	ldr	r2, [r1, #20]
+ 19c:	e2022001 	and	r2, r2, #1
+ 1a0:	e3520000 	cmp	r2, #0
+ 1a4:	0afffffb 	beq	0x198
+ 1a8:	e5d10000 	ldrb	r0, [r1]
+ 1ac:	e8bd8006 	pop	{r1, r2, pc}
+ 1b0:	e92d4003 	push	{r0, r1, lr}
+ 1b4:	e59f00d4 	ldr	r0, [pc, #212]	; 0x290
+ 1b8:	e59f10d4 	ldr	r1, [pc, #212]	; 0x294
+ 1bc:	e5801048 	str	r1, [r0, #72]	; 0x48
+ 1c0:	eb000003 	bl	0x1d4
+ 1c4:	e59f10cc 	ldr	r1, [pc, #204]	; 0x298
+ 1c8:	e5801048 	str	r1, [r0, #72]	; 0x48
+ 1cc:	eb000000 	bl	0x1d4
+ 1d0:	e8bd8003 	pop	{r0, r1, pc}
+ 1d4:	e5901034 	ldr	r1, [r0, #52]	; 0x34
+ 1d8:	e2011010 	and	r1, r1, #16
+ 1dc:	e3510000 	cmp	r1, #0
+ 1e0:	1afffffb 	bne	0x1d4
+ 1e4:	e12fff1e 	bx	lr
+ 1e8:	e92d4007 	push	{r0, r1, r2, lr}
+ 1ec:	e1a01000 	mov	r1, r0
+ 1f0:	e4d10001 	ldrb	r0, [r1], #1
+ 1f4:	e20000ff 	and	r0, r0, #255	; 0xff
+ 1f8:	e3500000 	cmp	r0, #0
+ 1fc:	0a000001 	beq	0x208
+ 200:	ebffffda 	bl	0x170
+ 204:	eafffff9 	b	0x1f0
+ 208:	e8bd8007 	pop	{r0, r1, r2, pc}
+ 20c:	e1a02000 	mov	r2, r0
+ 210:	e1a03001 	mov	r3, r1
+ 214:	e3a00000 	mov	r0, #0
+ 218:	e1520003 	cmp	r2, r3
+ 21c:	ba000002 	blt	0x22c
+ 220:	e0422003 	sub	r2, r2, r3
+ 224:	e2800001 	add	r0, r0, #1
+ 228:	eafffffa 	b	0x218
+ 22c:	e12fff1e 	bx	lr
+ 230:	e92d4007 	push	{r0, r1, r2, lr}
+ 234:	e3a0100a 	mov	r1, #10
+ 238:	ebfffff3 	bl	0x20c
+ 23c:	e2800030 	add	r0, r0, #48	; 0x30
+ 240:	ebffffca 	bl	0x170
+ 244:	e2820030 	add	r0, r2, #48	; 0x30
+ 248:	ebffffc8 	bl	0x170
+ 24c:	e8bd8007 	pop	{r0, r1, r2, pc}
+ 250:	6c6c6548 	cfstr64vs	mvdx6, [ip], #-288	; 0xfffffee0
+ 254:	6f77206f 	svcvs	0x0077206f
+ 258:	21646c72 	smccs	18114	; 0x46c2
+ 25c:	0a212121 	beq	0x8486e8
+ 260:	0000000d 	andeq	r0, r0, sp
+ 264:	4804c190 	stmdami	r4, {r4, r7, r8, lr, pc}
+ 268:	4804c194 	stmdami	r4, {r2, r4, r7, r8, lr, pc}
+ 26c:	44e000ac 	strbtmi	r0, [r0], #172	; 0xac
+ 270:	00040002 	andeq	r0, r4, r2
+ 274:	4804c134 	stmdami	r4, {r2, r4, r5, r8, lr, pc}
+ 278:	44e00804 	strbtmi	r0, [r0], #2052	; 0x804
+ 27c:	44e00800 	strbtmi	r0, [r0], #2048	; 0x800
+ 280:	44e3e000 	strbtmi	lr, [r3], #0
+ 284:	83e70b13 	mvnhi	r0, #19456	; 0x4c00
+ 288:	95a4f1e0 	strls	pc, [r4, #480]!	; 0x1e0
+ 28c:	44e09000 	strbtmi	r9, [r0], #0
+ 290:	44e35000 	strbtmi	r5, [r3], #0
+ 294:	0000aaaa 	andeq	sl, r0, sl, lsr #21
+ 298:	00005555 	andeq	r5, r0, r5, asr r5
